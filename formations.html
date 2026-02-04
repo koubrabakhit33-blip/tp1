@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENASTIC - Formations</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="container">
+        <header>
+            <img src="logo.png" alt="Logo ENASTIC" id="logo">
+            <h3>Ici commence votre avenir !</h3>
+        </header>
+
+        <div id="banniere">
+            <img src="banniere.png" alt="Bannière ENASTIC">
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html">Présentation</a></li>
+                <li><a href="admission.html">Admissions</a></li>
+                <li><a href="formations.html" class="active">Formations</a></li>
+                <li><a href="recherche.html">Recherche</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <section id="corps">
+            <article>
+                <h1>Offres de formations</h1>
+                <p>Parcours pluridisciplinaire dans le système LMD</p>
+
+                <h2>Cycle licence</h2>
+                <p><strong>Formation informatique, télécommunication et Multimédia :</strong></p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Spécialité Informatique</th>
+                            <th>Spécialité Télécommunication</th>
+                            <th>Spécialité Multimédia</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Base de données</td><td>Radiocom</td><td>Infographie</td></tr>
+                        <tr><td>Génie logiciel</td><td>Réseau & Télécom</td><td>Prise de vue</td></tr>
+                        <tr><td>Cyber sécurité</td><td>Electro & sys. embarqués</td><td>Prise de son</td></tr>
+                    </tbody>
+                </table>
+
+                <p><strong>Formation management des TIC :</strong></p>
+                <p>La spécialisation en dernière année est proposée par 3 options : E-marketing et économie numérique, Management d'innovation et gestion de projets et Technico-commercial.</p>
+
+                <h2>Cycle Mastère</h2>
+                <ul>
+                    <li>Télécommunications et systèmes embarqués</li>
+                    <li>Génie logiciel & multimédia</li>
+                    <li>Cyber sécurité, Réseaux & systèmes</li>
+                    <li>Management et Régulation des TIC</li>
+                </ul>
+
+                <h2>Cycle Doctoral</h2>
+                <p>Doctorat à l'internationale : cotutelle avec les universités partenaires (USA, Europe, Afrique).</p>
+            </article>
+
+        </section>
+
+        <footer>
+            <div class="footer-col">
+                <p>Copyright © <span id="current-year">2026</span> ENASTIC</p>
+                <p>(00235) 22 52 16 66</p>
+                <p>contact@enastic.td</p>
+            </div>
+            <div class="footer-col">
+                <h3>NOTRE ECOLE</h3>
+                <ul><li>Présentation</li><li>Actualités</li><li>Evènements</li></ul>
+            </div>
+            <div class="footer-col">
+                <h3>ADMISSIONS</h3>
+                <ul><li>Cycle licence</li><li>Cycle master</li><li>Formation doctorale</li></ul>
+            </div>
+            <div class="footer-col">
+                <h3>FORMATIONS</h3>
+                <ul><li>Cycle licence</li><li>Cycle master</li><li>Formation doctorale</li><li>Double diplôme</li></ul>
+            </div>
+        </footer>
+    </div>
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

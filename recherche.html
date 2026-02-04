@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENASTIC - Recherche</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        .search-container {
+            max-width: 600px;
+            margin: 40px auto;
+            text-align: center;
+        }
+        .search-box {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        .search-box input {
+            flex: 1;
+            padding: 12px;
+            border: 2px solid #0056b3;
+            border-radius: 6px;
+            font-size: 1em;
+        }
+        .search-box button {
+            background-color: #0056b3;
+            color: white;
+            border: none;
+            padding: 0 25px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .search-results {
+            text-align: left;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+        .result-item {
+            margin-bottom: 20px;
+        }
+        .result-item h3 {
+            margin-bottom: 5px;
+        }
+        .result-item h3 a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+        .result-item h3 a:hover {
+            text-decoration: none;
+            color: #ff0000;
+        }
+        .result-item p {
+            font-size: 0.9em;
+            color: #666;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <header>
+            <img src="logo.png" alt="Logo ENASTIC" id="logo">
+            <h3>Ici commence votre avenir !</h3>
+        </header>
+
+        <div id="banniere">
+            <img src="banniere.png" alt="Bannière ENASTIC">
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html">Présentation</a></li>
+                <li><a href="admission.html">Admissions</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="recherche.html" class="active">Recherche</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <section id="corps">
+            <article style="flex: 1;">
+                <h1>Recherche sur le site</h1>
+                <div class="search-container">
+                    <div class="search-box">
+                        <input type="text" placeholder="Que recherchez-vous ?">
+                        <button>Rechercher</button>
+                    </div>
+                    
+                    <div class="search-results">
+                        <p>Suggestions de recherche :</p>
+                        <div class="result-item">
+                            <h3><a href="formations.html">Cycles de formation</a></h3>
+                            <p>Découvrez nos programmes en Licence, Master et Doctorat dans les domaines des TIC.</p>
+                        </div>
+                        <div class="result-item">
+                            <h3><a href="admission.html">Concours d'entrée</a></h3>
+                            <p>Informations sur les modalités d'admission et le rôle de l'ONECS.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <footer>
+            <div class="footer-col">
+                <p>Copyright © <span id="current-year">2026</span> ENASTIC</p>
+                <p>(00235) 22 52 16 66</p>
+                <p>contact@enastic.td</p>
+            </div>
+            <div class="footer-col">
+                <h3>NOTRE ECOLE</h3>
+                <ul>
+                    <li>Présentation</li>
+                    <li>Actualités</li>
+                    <li>Evènements</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>ADMISSIONS</h3>
+                <ul>
+                    <li>Cycle licence</li>
+                    <li>Cycle master</li>
+                    <li>Formation doctorale</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>FORMATIONS</h3>
+                <ul>
+                    <li>Cycle licence</li>
+                    <li>Cycle master</li>
+                    <li>Formation doctorale</li>
+                    <li>Double diplôme</li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

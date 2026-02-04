@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENASTIC - Présentation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="container">
+        <header>
+            <img src="logo.png" alt="Logo ENASTIC" id="logo">
+            <h3>Ici commence votre avenir !</h3>
+        </header>
+
+        <div id="banniere">
+            <img src="banniere.png" alt="Bannière ENASTIC">
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="presentation.html" class="active">Présentation</a></li>
+                <li><a href="admission.html">Admissions</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="recherche.html">Recherche</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <section id="corps">
+            <article>
+                <h1>PRÉSENTATION</h1>
+                <p>L'Ecole Nationale Supérieure des Technologies de l'Information et de la Communication (ENASTIC) est un établissement public d'enseignement, de recherche, d'innovation et de formations supérieures dans les domaines des Communications électroniques.</p>
+                <p>Elle est créée par Ordonnance numéro 005/PR/2015 du 02 mars 2015 et est dotée de la personnalité juridique et de l'autonomie financière.</p>
+                <p>L'ENASTIC, administrée par un Conseil d'Administration, dirigée par un Directeur Général et placée sous la tutelle du Ministère des Postes et des Nouvelles Technologies de l'Information. Le Ministère de l'Enseignement Supérieur, de la Recherche et de l'Innovation assure l'organisation académique et pédagogique.</p>
+
+                <h2>Ses missions</h2>
+                <ul>
+                    <li>Assurer la formation initiale et continue dans les domaines des TIC ;</li>
+                    <li>Entreprendre la recherche appliquée d'intérêt général en vue de promouvoir l'innovation pour le développement socio-économique ;</li>
+                    <li>Développer la recherche scientifique et technologique ainsi que la valorisation des résultats et la diffusion de la culture et de l'information scientifique.</li>
+                </ul>
+
+                <h2>Ses futures actions</h2>
+                <ol>
+                    <li>Former des cadres des secteurs publics et privés dans le domaine des technologies de l'information et de la communication.</li>
+                    <li>Rechercher, développer les moyens de communications en place au Tchad pour améliorer le développement socio-économique du pays.</li>
+                    <li>Former des jeunes à la culture scientifique pour les rendre aptes à diriger, élaborer et porter des projets d'avenir structurant adossés aux Technologies de l'Information et de la Communication (TIC).</li>
+                </ol>
+            </article>
+
+            <aside id="aside-presentation">
+                <h2>Siège de l'ENASTIC</h2>
+                <p>L'ENASTIC est désormais siégée au quartier Goudji (nouveau siège officiel), N'Djamena-Tchad.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-vimeo"></i></a>
+                    <a href="#"><i class="fab fa-flickr"></i></a>
+                    <a href="#"><i class="fas fa-rss"></i></a>
+                </div>
+            </aside>
+        </section>
+
+        <footer>
+            <div class="footer-col">
+                <p>Copyright © <span id="current-year">2026</span> ENASTIC</p>
+                <p>(00235) 22 52 16 66</p>
+                <p>contact@enastic.td</p>
+            </div>
+            <div class="footer-col">
+                <h3>NOTRE ECOLE</h3>
+                <ul>
+                    <li>Présentation</li>
+                    <li>Actualités</li>
+                    <li>Evènements</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>ADMISSIONS</h3>
+                <ul>
+                    <li>Cycle licence</li>
+                    <li>Cycle master</li>
+                    <li>Formation doctorale</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>FORMATIONS</h3>
+                <ul>
+                    <li>Cycle licence</li>
+                    <li>Cycle master</li>
+                    <li>Formation doctorale</li>
+                    <li>Double diplôme</li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

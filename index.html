@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ENASTIC - Accueil</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="container">
+      <!-- En-tête -->
+      <header>
+        <img src="logo.png" alt="Logo ENASTIC" id="logo" />
+        <h3>Ici commence votre avenir !</h3>
+      </header>
+
+      <!-- Bannière -->
+      <div id="banniere">
+        <img src="banniere.png" alt="Bannière ENASTIC" />
+      </div>
+
+      <!-- Menu de navigation -->
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Accueil</a></li>
+          <li><a href="presentation.html">Présentation</a></li>
+          <li><a href="admission.html">Admissions</a></li>
+          <li><a href="formations.html">Formations</a></li>
+          <li><a href="recherche.html">Recherche</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Corps de la page -->
+      <section id="corps">
+        <article>
+          <h1>Mot de Bienvenue</h1>
+          <img src="dg.png" alt="Docteur HAGGAR BACHAR SALIM" id="dg-photo">
+          <p>Mot de bienvenue du Directeur Général de l'Ecole Nationale Supérieure des Technologies de l'Information et de la Communication (ENASTIC), Docteur HAGGAR BACHAR SALIM. Chers Internautes,</p>
+          <p>Je vous souhaite la bienvenue sur le site web officiel de l'Ecole Nationale Supérieure des Technologies de l'Information et de la Communication (ENASTIC) !</p>
+          <p>En mettant ce portail en ligne, l'ENASTIC souhaite répondre aux exigences (enjeux) de l'ère, dont celui d'un monde en pleine évolution dans lequel les nouvelles technologies constituent de véritables supports de d'information et de communication. Ces outils aux potentialités immenses nous offrent la possibilité mérite d'informer, en temps réel, des milliers de personnes aux quatre coins du monde.</p>
+          <p>A travers ce site web, nous voulons rendre visible, au monde, la vision de l'ENASTIC, tout en créant un cadre d'échange interactif avec l'extérieur. En navigant sur le site web, vous y découvrirez notre Ecole avec ses différentes formations, recherches et d'innovation ainsi que toutes nos activités et réalisations.</p>
+          <p>Je vous souhaite une excellente visite de notre portail officiel !<br><br><strong>Cordialement !</strong><br>HAGGAR BACHAR SALIM<br>DG de L'ENASTIC.</p>
+        </article>
+
+      </section>
+
+      <!-- Pied de page -->
+      <footer>
+        <div class="footer-col">
+          <p>Copyright © <span id="current-year">2026</span> ENASTIC</p>
+          <p>(00235) 22 52 16 66</p>
+          <p>contact@enastic.td</p>
+        </div>
+        <div class="footer-col">
+          <h3>NOTRE ECOLE</h3>
+          <ul>
+            <li>Présentation</li>
+            <li>Actualités</li>
+            <li>Evènements</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>ADMISSIONS</h3>
+          <ul>
+            <li>Cycle licence</li>
+            <li>Cycle master</li>
+            <li>Formation doctorale</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>FORMATIONS</h3>
+          <ul>
+            <li>Cycle licence</li>
+            <li>Cycle master</li>
+            <li>Formation doctorale</li>
+            <li>Double diplôme</li>
+          </ul>
+        </div>
+      </footer>
+    </div>
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
